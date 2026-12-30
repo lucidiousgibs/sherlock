@@ -1,12 +1,11 @@
 Apple Discussions
-Blogger
-Campsite
-Championat
-Codementor
+Creativepool
+DMOJ
 GNOME VCS
 Linktree
-Minecraft
+Notefolio
+OurDJTalk
+Portfolium
 RocketTube
 YandexMusic
 authorSTREAM
-nnRU
